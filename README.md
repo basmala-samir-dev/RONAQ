@@ -1,16 +1,41 @@
-# React + Vite
+# RONAQ | رونق
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A bilingual (English / Arabic) e-commerce store for skincare and haircare, built with React and Vite.
 
-Currently, two official plugins are available:
+**Live Demo:** https://ronaq-kohl.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- English and Arabic with a language toggle (full RTL support for Arabic)
+- Product search and filtering by category and brand
+- Product details page
+- Cart with total price
+- Wishlist
+- Login and register pages
+- Checkout page
+- Fully responsive design
 
-## React Compiler
+## Built With
+- React
+- Vite
+- JavaScript
+- React Router DOM
+- CSS Modules
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
+src/
+- Components/ (Navbar, Footer, Hero, Home, Products, ProductDetails, ProductCard, About, Contact, Login, Register, Cart, Wishlist, Checkout)
+- assets/
+- data/products.js
+- App.jsx
+- main.jsx
 
-## Expanding the ESLint configuration
+## Run Locally
+git clone https://github.com/basmala-samir-dev/RONAQ.git
+cd RONAQ
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+Basmala Samir
+- GitHub: https://github.com/basmala-samir-dev
+- LinkedIn: https://www.linkedin.com/in/basmala-samir-593323454
