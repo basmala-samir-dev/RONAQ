@@ -1,0 +1,35 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.searchField {
+  max-width: 280px;
+}
+
+.select {
+  max-width: 200px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.tab {
+  border: 1px solid var(--mauve);
+  background: transparent;
+  color: var(--mauve-dark);
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.activeTab {
+  background: var(--mauve-dark);
+  border-color: var(--mauve-dark);
+  color: var(--white);
+}

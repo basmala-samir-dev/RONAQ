@@ -1,0 +1,79 @@
+.back {
+  color: var(--mauve-dark);
+  font-weight: 600;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 24px;
+}
+
+.imageBox {
+  border-radius: 20px;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.imageBox img {
+  width: 100%;
+  display: block;
+}
+
+.placeholder {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: var(--mauve-dark);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.brand {
+  color: var(--mauve-dark);
+  font-weight: 600;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.qty button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--mauve);
+  background: transparent;
+  font-size: 18px;
+  color: var(--mauve-dark);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 800px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .imageBox {
+    height: 300px;
+  }
+}

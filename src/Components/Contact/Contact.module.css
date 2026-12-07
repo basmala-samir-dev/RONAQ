@@ -1,0 +1,19 @@
+.contact {
+  max-width: 600px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.form button {
+  align-self: flex-start;
+}
+
+.success {
+  color: var(--mauve-dark);
+  font-weight: 600;
+}

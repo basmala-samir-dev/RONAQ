@@ -1,0 +1,73 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.item {
+  background: var(--white);
+  border: 1px solid var(--taupe);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.details {
+  flex: 1;
+  min-width: 180px;
+}
+
+.brand {
+  color: var(--mauve-dark);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qty button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--mauve);
+  background: transparent;
+  color: var(--mauve-dark);
+  font-size: 18px;
+}
+
+.itemTotal {
+  font-weight: 700;
+  min-width: 60px;
+}
+
+.remove {
+  border: none;
+  background: none;
+  color: #a8324a;
+  font-weight: 600;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.total {
+  font-size: 24px;
+  font-weight: 700;
+}
